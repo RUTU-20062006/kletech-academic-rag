@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KLE Tech Academic Assistant — N1 RAG</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-badge">KLE</div>
+        <div>
+          <h1>Academic Assistant</h1>
+          <p class="muted">Domain RAG + Grounding</p>
+        </div>
+      </div>
+
+      <nav class="nav-list">
+        <button class="nav-btn active" data-tab="chat">Chat Assistant</button>
+        <button class="nav-btn" data-tab="docs">Documents &amp; OCR</button>
+        <button class="nav-btn" data-tab="metrics">KPI &amp; Ablation</button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="status-card">
+          <div class="status-row">
+            <span class="dot" id="status-dot"></span>
+            <span id="status-mode">Connecting...</span>
+          </div>
+          <div class="status-meta" id="status-counts">Loading corpus stats...</div>
+        </div>
+        <button id="theme-toggle" class="secondary-btn">Toggle Light / Dark</button>
+      </div>
+    </aside>
+
+    <main class="main-area">
+      <!-- TAB 1: CHAT -->
+      <section id="tab-chat" class="tab-panel active">
+        <div class="chat-layout">
+          <div class="chat-column">
+            <header class="panel-header">
+              <div>
+                <h2>Ask KLE Tech Documents</h2>
+                <p class="muted">Answers are strictly grounded in your uploaded regulations, syllabi, lab manuals, and circulars.</p>
+              </div>
+            </header>
+
+            <div class="suggestions" id="suggestions">
+              <button class="chip" data-q="When is Registration Day according to the Revised COE?">Registration Day (COE)</button>
+              <button class="chip" data-q="Which STM32 development board is used in the Microcontroller and Embedded Systems lab?">MCES Lab Board</button>
+              <button class="chip" data-q="What is the ISA and ESA marks split for Wireless and Mobile Networks?">WMN Marks Split</button>
+              <button class="chip chip-warn" data-q="What is my current CGPA?">Out-of-Scope Test (CGPA)</button>
+            </div>
+
+            <div class="chat-messages" id="chat-messages">
+              <div class="msg assistant">
+                <div class="msg-header">
+                  <span class="badge badge-neutral">Ready</span>
+                </div>
+                <div class="msg-body">
+                  Ask a question about your uploaded KLE Tech documents. Every answer includes source citations and an automated groundedness check.
+                </div>
+              </div>
+            </div>
+
+            <form class="chat-input-bar" id="chat-form">
+              <input
+                type="text"
+                id="chat-input"
+                placeholder="Ask about attendance rules, COE dates, lab experiments, or syllabus..."
+                autocomplete="off"
+                required
+              />
+              <button type="submit" class="primary-btn" id="send-btn">Ask</button>
+            </form>
+          </div>
+
+          <aside class="citations-column">
+            <div class="citations-header">
+              <h3>Retrieved Sources</h3>
+              <span class="muted" id="citations-count">Top-5 evidence</span>
+            </div>
+            <div class="citations-list" id="citations-list">
+              <p class="empty-note">Ask a question to inspect the retrieved document chunks, section numbers, OCR tags, and relevance scores.</p>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <!-- TAB 2: DOCUMENTS & OCR -->
+      <section id="tab-docs" class="tab-panel">
+        <header class="panel-header">
+          <div>
+            <h2>Knowledge Base &amp; OCR Ingestion</h2>
+            <p class="muted">Upload PDFs, TXT, or Markdown files. Scanned pages are automatically recovered with RapidOCR.</p>
+          </div>
+          <button class="secondary-btn" id="refresh-docs-btn">Refresh</button>
+        </header>
+
+        <div class="upload-box" id="upload-box">
+          <input type="file" id="file-input" multiple accept=".pdf,.txt,.md" hidden />
+          <p><strong>Drop PDFs here</strong> or click to browse</p>
+          <p class="muted">New files are saved to <code>data/raw/</code>, chunked by section, OCR-checked, and indexed immediately.</p>
+          <button type="button" class="primary-btn" id="choose-files-btn">Choose Files</button>
+          <div id="upload-status" class="upload-status"></div>
+        </div>
+
+        <div class="table-card">
+          <table>
+            <thead>
+              <tr>
+                <th>Document</th>
+                <th>Type</th>
+                <th>Date</th>
+                <th>Chunks</th>
+                <th>OCR</th>
+              </tr>
+            </thead>
+            <tbody id="docs-table-body">
+              <tr><td colspan="5" class="muted">Loading documents...</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- TAB 3: KPI & ABLATION -->
+      <section id="tab-metrics" class="tab-panel">
+        <header class="panel-header">
+          <div>
+            <h2>N1 KPI &amp; Ablation Dashboard</h2>
+            <p class="muted">Compares No-RAG, BM25, Dense FAISS, and Hybrid + Reranker against the 5 project KPIs.</p>
+          </div>
+          <button class="secondary-btn" id="refresh-metrics-btn">Reload Results</button>
+        </header>
+
+        <div class="kpi-grid" id="kpi-grid"></div>
+
+        <div id="ablation-banner" class="info-banner" style="display:none;"></div>
+
+        <div class="charts-grid" id="charts-grid"></div>
+
+        <div class="table-card" id="ablation-table-wrap" style="display:none;">
+          <table>
+            <thead>
+              <tr>
+                <th>Configuration</th>
+                <th>Questions</th>
+                <th>Answer F1 (%)</th>
+                <th>Recall@5 (%)</th>
+                <th>Grounded (%)</th>
+                <th>Hallucination (%)</th>
+                <th>Speed (tok/s)</th>
+              </tr>
+            </thead>
+            <tbody id="ablation-table-body"></tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
