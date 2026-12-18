@@ -1,0 +1,22 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Raw university documents & generated indices (keep private / lightweight in Git)
+data/raw/*.pdf
+data/raw/*.docx
+data/processed/
+results/*.json
+results/*.csv
+
+# Jupyter / Colab
+.ipynb_checkpoints/
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+.vscode/

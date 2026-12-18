@@ -1,0 +1,17 @@
+pymupdf>=1.24.0
+rapidocr-onnxruntime>=1.2.0
+rank-bm25>=0.2.2
+sentence-transformers>=3.0.0
+faiss-cpu>=1.8.0
+transformers>=4.44.0
+accelerate>=0.33.0
+bitsandbytes>=0.43.0
+datasets>=2.20.0
+peft>=0.12.0
+fastapi>=0.115.0
+uvicorn>=0.30.0
+python-multipart>=0.0.9
+gradio>=4.40.0
+pandas>=2.2.0
+numpy>=1.26.0
+tqdm>=4.66.0
