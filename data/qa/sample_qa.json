@@ -1,0 +1,31 @@
+[
+  {
+    "id": "sample_rule_001",
+    "context": "SECTION 7.2 ATTENDANCE REQUIREMENT (SYNTHETIC SAMPLE): A student must maintain at least <MIN_ATTENDANCE>% attendance in each registered course to be eligible to appear for the End Semester Examination (ESA).",
+    "question": "What minimum attendance is required to write the End Semester Examination?",
+    "answers": {
+      "text": ["at least <MIN_ATTENDANCE>%"],
+      "answer_start": [79]
+    },
+    "source_doc": "sample_regulations_placeholder.txt",
+    "section": "7.2",
+    "question_type": "rule_lookup",
+    "gold_chunk_id": "sample_regulations_placeholder_chunk_0001",
+    "doc_date": "2024-08-01"
+  },
+  {
+    "id": "sample_unanswerable_001",
+    "context": "SECTION 7.2 ATTENDANCE REQUIREMENT (SYNTHETIC SAMPLE): A student must maintain at least <MIN_ATTENDANCE>% attendance in each registered course to be eligible to appear for the End Semester Examination (ESA).",
+    "question": "What is my personal CGPA right now?",
+    "answers": {
+      "text": [],
+      "answer_start": []
+    },
+    "is_impossible": true,
+    "source_doc": "none",
+    "section": "none",
+    "question_type": "out_of_scope",
+    "gold_chunk_id": "",
+    "doc_date": ""
+  }
+]

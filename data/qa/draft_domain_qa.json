@@ -1,0 +1,240 @@
+[
+  {
+    "id": "draft_qa_0001",
+    "context": "Department of Computer Science and Engineering Microcontroller and Embedded Systems (26ECSC313) Semester V LAB MANUAL 2026-27 Platform: STM32 NUCLEO-F446RE Development Board IDE: STM32CubeIDE Department of Computer Science and Engineering Department of Computer Science and Engineering Microcontroller and Embedded Systems (26ECSC313) Laboratory Manual Exp. No. Title of the Experiment Page No. Study of Microcontroller Development Environment (IDE, Compiler, Flashing Tools) and Basic Program Execution GPIO Programming and LED Interfacing, Including Blinking Patterns and Digital Output Control Switch Interfacing and Input Handling, Including Debouncing Techniques Bitwise Logic and Arithmetic Instructions Timer Programming and Delay Generation using LED and Buzzer STM32 PWM Signal Generation and Control for LED Dimming using Potentiometer Event-Driven Object Detection Using an Ultrasonic Sensor and External Interupts Serial Communication Using UART, Transmitting and Receiving Data Between Microcontroller and PC Interfacing LDR Sensor and Displaying Light Intensity Using ADC Department of Computer Science and Engineering Department of Computer Science and Engineering Microcontroller and Embedded Systems (26ECSC313) Laboratory Manual EXPERIMENT 1 Study of Microcontroller Development Environment (IDE, Compiler, Flashing Tools) and Basic Program Execution 1. Aim To study the microcontroller development environment, including the IDE, compiler, debugger, and flashing tools, and to create, build, download, and execute a basic program on the STM32 NUCLEO-F446RE development board. 2. Objectives After completing this experiment, students will be able to: ● Understand the purpose of an Integrated Development Environment (IDE). ● Create a new project using STM32CubeIDE. ● Select the STM32 NUCLEO-F446RE development board. ● Understand the process of writing, compiling, and building an Embedded C program. ● Understand the role of the ST-LINK debugger/programmer. ● Build and flash a program into the STM32 microcontroller. ● Run and debug a basic program. 3. Apparatus / Hardware Required 1. STM32 NUCLEO-F446RE Development Board 2. USB Cable 3. PC / Laptop 4. Software Required ● STM32CubeIDE",
+    "question": "Which hardware platform is used in Microcontroller_and_Embedded_Systems_Lab_Manual.pdf?",
+    "answers": {
+      "text": [
+        "Platform: STM32 NUCLEO-F446RE Development Board IDE: STM32CubeIDE Department of Computer Science and Engineering Department of Computer Science and Engineering Microcontroller and Embedded Systems (26ECSC313) Laboratory Manual Exp. No. Title of the Experiment Page No. Study of Microcontroller Development Environment (IDE, Compiler, Flashing Tools) and Basic Program Execution GPIO Programming and LED Interfacing, Including Blinking Patterns and Digital Output Control Switch Interfacing and Input Handling, Including Debouncing Techniques Bitwise Logic and Arithmetic Instructions Timer Programming and Delay Generation using LED and Buzzer STM32 PWM Signal Generation and Control for LED Dimming using Potentiometer Event-Driven Object Detection Using an Ultrasonic Sensor and External Interupts Serial Communication Using UART, Transmitting and Receiving Data Between Microcontroller and PC Interfacing LDR Sensor and Displaying Light Intensity Using ADC Department of Computer Science and Engineering Department of Computer Science and Engineering Microcontroller and Embedded Systems (26ECSC313) Laboratory Manual EXPERIMENT 1 Study of Microcontroller Development Environment (IDE, Compiler, Flashing Tools) and Basic Program Execution 1. Aim To study the microcontroller development environment, including the IDE, compiler, debugger, and flashing tools, and to create, build, download, and execute a basic program on the STM32 NUCLEO-F446RE development board. 2. Objectives After completing this experiment, students will be able to: ● Understand the purpose of an Integrated Development Environment (IDE). ● Create a new project using STM32CubeIDE. ● Select the STM32 NUCLEO-F446RE development board. ● Understand the process of writing, compiling, and building an Embedded C program. ● Understand the role of the ST-LINK debugger/programmer. ● Build and flash a program into the STM32 microcontroller. ● Run and debug a basic program. 3. Apparatus / Hardware Required 1. STM32 NUCLEO-F446RE Development Board 2. USB Cable 3. PC / Laptop 4. Software Required ● STM32CubeIDE"
+      ],
+      "answer_start": [
+        126
+      ]
+    },
+    "source_doc": "Microcontroller_and_Embedded_Systems_Lab_Manual.pdf",
+    "section": "general",
+    "question_type": "lab_lookup",
+    "gold_chunk_id": "Microcontroller_and_Embedded_Systems_Lab_Manual_chunk_0001",
+    "doc_date": "",
+    "verified": false
+  },
+  {
+    "id": "draft_qa_0002",
+    "context": "KLE Technological\nUniversity\nCreating Value\nLeveraging Knowiedge\nREVISED\nCALENDAR OF EVENTS\nANAM0201/1.0\nODDSEMESTER2026-2027\n[For B.E (1\", 3rd, & 5tl), B.Arch (1s, 3rd, 5th, 7th & 9th), BBA, BCA, MCA (INTEGRATED), B.Com (5th)&\nB.Sc (FAD) (3rd&5th) Semesters)\nNoof\nWeek\nWeek days\nWorking\nMonth\nEvents\nNo.\nFRI\nSAT\nSUN\nWED\nTHU\nTUE\nMON\ndays\nSept\n1stSemStudentInductionProgram:Istto5thSept\nSept\nRegistration Day : 7th Sept\nGanesh Chaturthi:14t Sept\nSept\nLast date for the registration :15th Sept\nWorking with Monday Time Table:26h Sept\nSept\nWorking with Saturday Time Table:27th Sept\nMonthly attendance report : 1s Oct\nSept\nGandhi Jayanthi:2nd Oct\nOct\nClass Committee Meeting-1:3rd &5th Oct\nFormative Feedback :5th to 7th Oct\nOct\nMahalaya Amavasya :10th Oct\nOct\nMinor-1:15th,16th&17th Oct\nCompensatory Holiday:1gth Oct\nMahanavami Ayudha Pooja : 20th Oct\nVijaydashmi:21stOct\nOct\nStudent Counselling-1: 22nd to28th Oct\nLastdateforapplyingto Make-Upminor-1 : 23rd Oct\nMake-UpMinor-1:24th to 28th Oct\nOct\nMinor1Marks Display :29th Oct\nNov\nMonthly attendance report :2nd Nov\nNov\nClass Committee Meeting-2:2nd &3rd Nov\nLast date for course (s) dropping :3rd Nov\nCompensatory Holiday:9th Nov\nDeepavali:10t Nov\nNov\nWorking with Friday Time Table : 14th Nov\nWorking with Saturday Time Table :15th Nov\nNov\nSummative Feedback: 23rd to 25th Nov\nNov\nKanakadasa Jayanthi:27th Nov\nNov\nClass Committee Meeting-3:30th Nov&1s Dec\nDec\nMonthly attendance report : Ist Dec\nMinor-2:7th8h&9thDec\nDec\nLastdateforapplyingtoMake-Upminor-2:11thDec\nMake-UpMinor-2:12th to 16th Dec\nStudent Counselling-2:14th to 19th Dec\nDec\nMinor2Marks Display :17th Dec\nLast date for course (s)withdrawal:22nd Dec\nDec\nChristmas:25th Dec\nDec\nFinal attendance/Marks display :29th Dec\nNo of working\nImportant Dates:\nEnd ofterm\nTerm Commencement\nCourses\nDateof.Commencement\nPractical Exams\nTheory Exams\n29/12/26\n07/09/26\n01/01/27to05/01/27\n1t,3rd&stSemB.E\nFrom08/01/27\n01/01/27to05/01/27\n29/12/26\n1at,3rd5th,7th&9thSemB.Arch\n07/09/26\nFrom08/01/27\n07/09/26\n29/12/26\n01/01/27to05/01/27\n5thSemBBA,BCA,MCA(lnt.)&B.Com\nFrom08/01/27\n29/12/26\n07/09/26\n01/01/27to05/01/27\n3rd &sthSemB.Sc.(FAD)\nFrom08/01/27\nFeedback\nMinor exam\nHolidays\nMarks/Attendancedisplay\nSundays\nDEAN ACABEMICS\nDated:16/09/2026\nKLE Technologioal Unhyasi\nHubball.",
+    "question": "When is Registration Day according to Revised COE_B.E (1, 3, 5), B.Arch (1 to 9), BBA, BCA, MCA (INTEGRATED), B.Com (5) & B.Sc (FAD) (3 & 5).pdf?",
+    "answers": {
+      "text": [
+        "Registration Day : 7th Sept"
+      ],
+      "answer_start": [
+        391
+      ]
+    },
+    "source_doc": "Revised COE_B.E (1, 3, 5), B.Arch (1 to 9), BBA, BCA, MCA (INTEGRATED), B.Com (5) & B.Sc (FAD) (3 & 5).pdf",
+    "section": "general",
+    "question_type": "calendar_lookup",
+    "gold_chunk_id": "Revised_COE_B_E_1_3_5_B_Arch_1_to_9_BBA_BCA_MCA_INTEGRATED_B_Com_5_B_Sc_FAD_3_5_chunk_0001",
+    "doc_date": "",
+    "verified": false
+  },
+  {
+    "id": "draft_qa_0003",
+    "context": "Department of Computer Science and Engineering\nPage 1 of 34\nFMTH0306/Rev.1.0\nCourse Plan\nSemester: V\nYear: 2026-27\nCourse Title: Wireless and Mobile Networks\nCourse Code: 25ECSC312\nTotal Contact Hours: 68\nDuration of ESA: 3hrs\nISA Marks: 50\nESA Marks: 50\nLesson Plan Authors: Dr. Meenaxi M. Raikar, Prof. Pariksht Hegde, Prof.\nSandeep Kulkarni\nDate: 10/08/2026\nChecked By: Dr. Vijayalakshmi M.\nDate: 19/08/2026\nPrerequisites: Computer Networks (25ECSC211)\nCourse Outcomes (COs):\nAt the end of the course, the student should be able to:\n1. Analyze wireless network architectures, link characteristics, and MAC protocols to evaluate wireless LAN\nand personal area network systems.\n2. Apply frequency reuse, handoff, power control, and traffic engineering principles to analyze cellular\nsystem capacity and interference, and the evolution of cellular systems through LTE-Advanced.\n3. Illustrate the operation of Mobile IP, satellite communication systems, and WiMAX/IEEE 802.16\nbroadband wireless access to support mobility and long-range wireless connectivity.\n4. Demonstrate 5G architectural standards, RAN functional distribution, and 5G service categories in\nimplementing application for 5G network solutions.\n5. Examine network slicing architecture, SDN/NFV enabling technologies, and Multi-Access Edge\nComputing (MEC) to design low-latency, application-specific network solutions.\nDepartment of Computer Science and Engineering\nPage 2 of 34\nCourse Articulation Matrix: Mapping of Course Outcomes (COs) with Program Outcomes (POs)\nCourse Title: Wireless and Mobile Networks\nSemester: V",
+    "question": "What is the course title mentioned in WMN LP - Copy.pdf (general)?",
+    "answers": {
+      "text": [
+        "Course Title: Wireless and Mobile Networks"
+      ],
+      "answer_start": [
+        115
+      ]
+    },
+    "source_doc": "WMN LP - Copy.pdf",
+    "section": "general",
+    "question_type": "syllabus_lookup",
+    "gold_chunk_id": "WMN_LP_-_Copy_chunk_0001",
+    "doc_date": "",
+    "verified": false
+  },
+  {
+    "id": "draft_qa_0004",
+    "context": "Course Title: Wireless and Mobile Networks L-T-P : 3-0-1 Credits: 4 Contact Hrs: 5hrs/Week ISA Marks: 50 ESA Marks: 50 Total Marks: 100 Teaching Hrs.: 40 Practical: 28 Exam Duration: 3hrs Content Hrs. Unit - 1 Chapter 1: Wireless Networks Wireless Links and Network Characteristics, CDMA, Wi-Fi: 802.11 Wireless LANs, The 802.11 Architecture, The 802.11 MAC Protocol, The IEEE 802.11 Frame, Mobility in the Same IP Subnet, Advanced Features in 802.11, Personal Area Networks: Bluetooth and Zigbee. Chapter 2: Cellular Networks Principles of Cellular Networks: Cellular Network Organization, Frequency Reuse, Increasing Capacity Through Network Densification, Operation of Cellular Systems, Mobile Radio Propagation Effects, Handoff, Power Control, Traffic Engineering. First generation Analog, Second generation: TDMA, CDMA, Third generation cellular Systems. Chapter 3: Fourth Generation Systems and LTE-Advanced Purpose, Motivation, and Approach to 4G, LTE Architecture, Evolved Packet Core, LTE Resource Management, LTE Channel Structure and Protocols, LTE Radio Access Network, LTE-Advanced. Unit - 2 Chapter 4: Mobile Communication Technologies Mobile Application Platforms: Resource Constraints, The Interaction Layer, Two Example Hardware Stacks; Mobile IP: Operation of Mobile IP, Discovery, Registration, Tunneling; Long range communication: Satellite Parameters and Configurations, Satellite Capacity Allocation, Satellite Applications, Fixed Broadband Wireless Access, WiMAX/IEEE 802.16 Architecture and MAC Layer, Smart Grid. Chapter 5: 5G Standards and Specifications ITU-R, ITU-T and IMT-2020, 3GPP; 5G Architecture and Use Cases: NGMN 5G Architecture Framework, 3GPP 5G Architecture. Enhanced Mobile Broadband, Massive Machine Type Communications, Ultra-Reliable and Low-Latency Communications, RAN Architecture, RAN– Core Functional Split, RAN Protocol Architecture. Unit - 3 Chapter 6: Network Slicing Introduction to Network Slicing, Architecture, Types of Network Slices, Enabling Technologies: SDN & NFV; Resource Management and applications. Chapter 7: Multi Access Edge Computing MEC Architectural Concepts, MEC Support for Network Slicing, MEC Use Cases: Consumer- Oriented Services, Operator and Third-Party Services, Network Performance and QoS Improvements.",
+    "question": "What is the course title mentioned in WMN LP - Copy.pdf (Course Title: Wireless and Mobile Networ)?",
+    "answers": {
+      "text": [
+        "Course Title: Wireless and Mobile Networks L-T-P : 3-0-1 Credits: 4 Contact Hrs: 5hrs/Week ISA Marks: 50 ESA Marks: 50 Total Marks: 100 Teaching Hrs.: 40 Practical: 28 Exam Duration: 3hrs Content Hrs. Unit - 1 Chapter 1: Wireless Networks Wireless Links and Network Characteristics, CDMA, Wi-Fi: 802.11 Wireless LANs, The 802.11 Architecture, The 802.11 MAC Protocol, The IEEE 802.11 Frame, Mobility in the Same IP Subnet, Advanced Features in 802.11, Personal Area Networks: Bluetooth and Zigbee. Chapter 2: Cellular Networks Principles of Cellular Networks: Cellular Network Organization, Frequency Reuse, Increasing Capacity Through Network Densification, Operation of Cellular Systems, Mobile Radio Propagation Effects, Handoff, Power Control, Traffic Engineering. First generation Analog, Second generation: TDMA, CDMA, Third generation cellular Systems. Chapter 3: Fourth Generation Systems and LTE-Advanced Purpose, Motivation, and Approach to 4G, LTE Architecture, Evolved Packet Core, LTE Resource Management, LTE Channel Structure and Protocols, LTE Radio Access Network, LTE-Advanced. Unit - 2 Chapter 4: Mobile Communication Technologies Mobile Application Platforms: Resource Constraints, The Interaction Layer, Two Example Hardware Stacks; Mobile IP: Operation of Mobile IP, Discovery, Registration, Tunneling; Long range communication: Satellite Parameters and Configurations, Satellite Capacity Allocation, Satellite Applications, Fixed Broadband Wireless Access, WiMAX/IEEE 802.16 Architecture and MAC Layer, Smart Grid. Chapter 5: 5G Standards and Specifications ITU-R, ITU-T and IMT-2020, 3GPP; 5G Architecture and Use Cases: NGMN 5G Architecture Framework, 3GPP 5G Architecture. Enhanced Mobile Broadband, Massive Machine Type Communications, Ultra-Reliable and Low-Latency Communications, RAN Architecture, RAN– Core Functional Split, RAN Protocol Architecture. Unit - 3 Chapter 6: Network Slicing Introduction to Network Slicing, Architecture, Types of Network Slices, Enabling Technologies: SDN & NFV; Resource Management and applications. Chapter 7: Multi Access Edge Computing MEC Architectural Concepts, MEC Support for Network Slicing, MEC Use Cases: Consumer- Oriented Services, Operator and Third-Party Services, Network Performance and QoS Improvements."
+      ],
+      "answer_start": [
+        0
+      ]
+    },
+    "source_doc": "WMN LP - Copy.pdf",
+    "section": "Course Title: Wireless and Mobile Networ",
+    "question_type": "syllabus_lookup",
+    "gold_chunk_id": "WMN_LP_-_Copy_chunk_0005",
+    "doc_date": "",
+    "verified": false
+  },
+  {
+    "id": "draft_qa_0005",
+    "context": "Course Title: Wireless and Mobile Networks L-T-P : 3-0-1 Credits: 4 Contact Hrs: 5hrs/Week ISA Marks: 50 ESA Marks: 50 Total Marks: 100 Teaching Hrs.: 40 Practical: 28 Exam Duration: 3hrs Content Hrs. Unit - 1 Chapter 1: Wireless Networks Wireless Links and Network Characteristics, CDMA, Wi-Fi: 802.11 Wireless LANs, The 802.11 Architecture, The 802.11 MAC Protocol, The IEEE 802.11 Frame, Mobility in the Same IP Subnet, Advanced Features in 802.11, Personal Area Networks: Bluetooth and Zigbee. Chapter 2: Cellular Networks Principles of Cellular Networks: Cellular Network Organization, Frequency Reuse, Increasing Capacity Through Network Densification, Operation of Cellular Systems, Mobile Radio Propagation Effects, Handoff, Power Control, Traffic Engineering. First generation Analog, Second generation: TDMA, CDMA, Third generation cellular Systems. Chapter 3: Fourth Generation Systems and LTE-Advanced Purpose, Motivation, and Approach to 4G, LTE Architecture, Evolved Packet Core, LTE Resource Management, LTE Channel Structure and Protocols, LTE Radio Access Network, LTE-Advanced. Unit - 2 Chapter 4: Mobile Communication Technologies Mobile Application Platforms: Resource Constraints, The Interaction Layer, Two Example Hardware Stacks; Mobile IP: Operation of Mobile IP, Discovery, Registration, Tunneling; Long range communication: Satellite Parameters and Configurations, Satellite Capacity Allocation, Satellite Applications, Fixed Broadband Wireless Access, WiMAX/IEEE 802.16 Architecture and MAC Layer, Smart Grid. Chapter 5: 5G Standards and Specifications ITU-R, ITU-T and IMT-2020, 3GPP; 5G Architecture and Use Cases: NGMN 5G Architecture Framework, 3GPP 5G Architecture. Enhanced Mobile Broadband, Massive Machine Type Communications, Ultra-Reliable and Low-Latency Communications, RAN Architecture, RAN– Core Functional Split, RAN Protocol Architecture. Unit - 3 Chapter 6: Network Slicing Introduction to Network Slicing, Architecture, Types of Network Slices, Enabling Technologies: SDN & NFV; Resource Management and applications. Chapter 7: Multi Access Edge Computing MEC Architectural Concepts, MEC Support for Network Slicing, MEC Use Cases: Consumer- Oriented Services, Operator and Third-Party Services, Network Performance and QoS Improvements.",
+    "question": "How many credits are listed in WMN LP - Copy.pdf (Course Title: Wireless and Mobile Networ)?",
+    "answers": {
+      "text": [
+        "Credits: 4"
+      ],
+      "answer_start": [
+        57
+      ]
+    },
+    "source_doc": "WMN LP - Copy.pdf",
+    "section": "Course Title: Wireless and Mobile Networ",
+    "question_type": "syllabus_lookup",
+    "gold_chunk_id": "WMN_LP_-_Copy_chunk_0005",
+    "doc_date": "",
+    "verified": false
+  },
+  {
+    "id": "draft_qa_0006",
+    "context": "Course Title: Wireless and Mobile Networks L-T-P : 3-0-1 Credits: 4 Contact Hrs: 5hrs/Week ISA Marks: 50 ESA Marks: 50 Total Marks: 100 Teaching Hrs.: 40 Practical: 28 Exam Duration: 3hrs Content Hrs. Unit - 1 Chapter 1: Wireless Networks Wireless Links and Network Characteristics, CDMA, Wi-Fi: 802.11 Wireless LANs, The 802.11 Architecture, The 802.11 MAC Protocol, The IEEE 802.11 Frame, Mobility in the Same IP Subnet, Advanced Features in 802.11, Personal Area Networks: Bluetooth and Zigbee. Chapter 2: Cellular Networks Principles of Cellular Networks: Cellular Network Organization, Frequency Reuse, Increasing Capacity Through Network Densification, Operation of Cellular Systems, Mobile Radio Propagation Effects, Handoff, Power Control, Traffic Engineering. First generation Analog, Second generation: TDMA, CDMA, Third generation cellular Systems. Chapter 3: Fourth Generation Systems and LTE-Advanced Purpose, Motivation, and Approach to 4G, LTE Architecture, Evolved Packet Core, LTE Resource Management, LTE Channel Structure and Protocols, LTE Radio Access Network, LTE-Advanced. Unit - 2 Chapter 4: Mobile Communication Technologies Mobile Application Platforms: Resource Constraints, The Interaction Layer, Two Example Hardware Stacks; Mobile IP: Operation of Mobile IP, Discovery, Registration, Tunneling; Long range communication: Satellite Parameters and Configurations, Satellite Capacity Allocation, Satellite Applications, Fixed Broadband Wireless Access, WiMAX/IEEE 802.16 Architecture and MAC Layer, Smart Grid. Chapter 5: 5G Standards and Specifications ITU-R, ITU-T and IMT-2020, 3GPP; 5G Architecture and Use Cases: NGMN 5G Architecture Framework, 3GPP 5G Architecture. Enhanced Mobile Broadband, Massive Machine Type Communications, Ultra-Reliable and Low-Latency Communications, RAN Architecture, RAN– Core Functional Split, RAN Protocol Architecture. Unit - 3 Chapter 6: Network Slicing Introduction to Network Slicing, Architecture, Types of Network Slices, Enabling Technologies: SDN & NFV; Resource Management and applications. Chapter 7: Multi Access Edge Computing MEC Architectural Concepts, MEC Support for Network Slicing, MEC Use Cases: Consumer- Oriented Services, Operator and Third-Party Services, Network Performance and QoS Improvements.",
+    "question": "What is the ISA and ESA marks split in WMN LP - Copy.pdf (Course Title: Wireless and Mobile Networ)?",
+    "answers": {
+      "text": [
+        "ISA Marks: 50 ESA Marks: 50"
+      ],
+      "answer_start": [
+        91
+      ]
+    },
+    "source_doc": "WMN LP - Copy.pdf",
+    "section": "Course Title: Wireless and Mobile Networ",
+    "question_type": "rule_lookup",
+    "gold_chunk_id": "WMN_LP_-_Copy_chunk_0005",
+    "doc_date": "",
+    "verified": false
+  },
+  {
+    "id": "draft_qa_0007",
+    "context": "Course Title: Wireless and Mobile Networks Code: 25ECSC312 Course outcomes (COs) Weightage in assessment Assessment Methods ISA – I ISA - II Assignment ESA 1. Analyze wireless network architectures, link characteristics, and MAC protocols to evaluate wireless LAN and personal area network systems. 10% √ - √ √ 2. Apply frequency reuse, handoff, power control, and traffic engineering principles to analyze cellular system capacity and interference, and the evolution of cellular systems through LTE- Advanced. 30% √ - √ √ 3. Illustrate the operation of Mobile IP, satellite communication systems, and WiMAX/IEEE 802.16 broadband wireless access to support mobility and long-range wireless connectivity. 20% - √ √ √ 4. Demonstrate 5G architectural standards, RAN functional distribution, and 5G service categories in implementing application for 5G network solutions. 20% - √ √ √ 5. Examine network slicing architecture, SDN/NFV enabling technologies, and Multi-Access Edge Computing (MEC) to design low-latency, application-specific network solutions. 20% - - √ √ Weightage 19% 18% 50% 13% Department of Computer Science and Engineering Page 8 of 34 List of Sample Experiments Expt. /Job No Brief description of experiments No of slots 1. Configure a wireless network simulation using different propagation models : such as Free Space, Two-Ray Ground, and Log-Distance, and analyze their impact on signal propagation, interference, mobility, and link performance. 2. Capture and analyze wireless traffic: to study beacon transmission, spectrum/channel usage, packet behavior, and network telemetry metrics. 3. Configure a wireless client for active and passive scanning: and compare discovery time, network response, and the impact of scanning on power consumption. 4. Configure a mobile wireless node moving between two access points/base stations: and analyze the handover process, packet loss, delay, and connectivity during mobility. 5. Install and configure Open5GS as a standalone 5G Core and integrate a software- based gNB using UERANSIM/OAI:",
+    "question": "What is the course title mentioned in WMN LP - Copy.pdf (25ECSC312)?",
+    "answers": {
+      "text": [
+        "Course Title: Wireless and Mobile Networks Code: 25ECSC312 Course outcomes (COs) Weightage in assessment Assessment Methods ISA – I ISA - II Assignment ESA 1. Analyze wireless network architectures, link characteristics, and MAC protocols to evaluate wireless LAN and personal area network systems. 10% √ - √ √ 2. Apply frequency reuse, handoff, power control, and traffic engineering principles to analyze cellular system capacity and interference, and the evolution of cellular systems through LTE- Advanced. 30% √ - √ √ 3. Illustrate the operation of Mobile IP, satellite communication systems, and WiMAX/IEEE 802.16 broadband wireless access to support mobility and long-range wireless connectivity. 20% - √ √ √ 4. Demonstrate 5G architectural standards, RAN functional distribution, and 5G service categories in implementing application for 5G network solutions. 20% - √ √ √ 5. Examine network slicing architecture, SDN/NFV enabling technologies, and Multi-Access Edge Computing (MEC) to design low-latency, application-specific network solutions. 20% - - √ √ Weightage 19% 18% 50% 13% Department of Computer Science and Engineering Page 8 of 34 List of Sample Experiments Expt. /Job No Brief description of experiments No of slots 1. Configure a wireless network simulation using different propagation models : such as Free Space, Two-Ray Ground, and Log-Distance, and analyze their impact on signal propagation, interference, mobility, and link performance. 2. Capture and analyze wireless traffic: to study beacon transmission, spectrum/channel usage, packet behavior, and network telemetry metrics. 3. Configure a wireless client for active and passive scanning: and compare discovery time, network response, and the impact of scanning on power consumption. 4. Configure a mobile wireless node moving between two access points/base stations: and analyze the handover process, packet loss, delay, and connectivity during mobility. 5. Install and configure Open5GS as a standalone 5G Core and integrate a software- based gNB using UERANSIM/OAI:"
+      ],
+      "answer_start": [
+        0
+      ]
+    },
+    "source_doc": "WMN LP - Copy.pdf",
+    "section": "25ECSC312",
+    "question_type": "syllabus_lookup",
+    "gold_chunk_id": "WMN_LP_-_Copy_chunk_0008",
+    "doc_date": "",
+    "verified": false
+  },
+  {
+    "id": "draft_qa_0008",
+    "context": "Course Title: Wireless and Mobile Networks Duration: 1 hour 15 minutes Max. Marks: 40 Note: Answer any two full questions. All questions carry equal marks. Q.No Questions Marks CO BL PI Code 1a Explain the architecture and operation of IEEE 802.11 Wireless LANs, describing the role of the MAC protocol. CO1 L2 1.4.3 b Two users share the same channel using CDMA. User A: CA=[+1,−1,+1,−1], User B: CB=[+1,+1,−1,−1]. If the combined received signal is [2,0,2,0], recover the transmitted bit for each user. CO1 L3 2.2.4 c An analog cellular system has a total of 40 MHz of bandwidth and uses two 15-kHz simplex channels to provide full-duplex voice and control channels. (i) Find the number of channels available per cell for a frequency reuse factor of 4, 7, and 12 cells. (ii) If 2 MHz is dedicated to control channels with 2 control channels needed per cell, determine a reasonable distribution of control and voice channels for each reuse factor. CO2 L3 2.2.4 2a Explain cellular network organization and the principle of frequency reuse. CO2 L2 1.4.3 b Explain the RTS/CTS mechanism used in the Distributed Coordination Function (DCF) of IEEE 802.11 and how it helps in mitigating the hidden terminal problem. A wireless network has a collision probability of 0.3 when RTS/CTS is not used. The data transmission time is 1000 μs, and the combined RTS/CTS overhead is 60 μs. Determine whether enabling RTS/CTS improves the overall transmission performance. CO1 L3 2.2.4 c A cellular base station receives 240 calls per hour with average call duration of 2.5 minutes. Calculate the traffic intensity, and if 12 calls are blocked, find the Grade of Service. CO2 L3 1.4.3 3a Explain the characteristics of wireless links. How does it differ from the wired link. CO1 L2 1.4.3 b Describe how a",
+    "question": "What is the course title mentioned in WMN LP - Copy.pdf (Course Title: Wireless and Mobile Networ)?",
+    "answers": {
+      "text": [
+        "Course Title: Wireless and Mobile Networks Duration: 1 hour 15 minutes Max. Marks: 40 Note: Answer any two full questions. All questions carry equal marks. Q.No Questions Marks CO BL PI Code 1a Explain the architecture and operation of IEEE 802.11 Wireless LANs, describing the role of the MAC protocol. CO1 L2 1.4.3 b Two users share the same channel using CDMA. User A: CA=[+1,−1,+1,−1], User B: CB=[+1,+1,−1,−1]. If the combined received signal is [2,0,2,0], recover the transmitted bit for each user. CO1 L3 2.2.4 c An analog cellular system has a total of 40 MHz of bandwidth and uses two 15-kHz simplex channels to provide full-duplex voice and control channels. (i) Find the number of channels available per cell for a frequency reuse factor of 4, 7, and 12 cells. (ii) If 2 MHz is dedicated to control channels with 2 control channels needed per cell, determine a reasonable distribution of control and voice channels for each reuse factor. CO2 L3 2.2.4 2a Explain cellular network organization and the principle of frequency reuse. CO2 L2 1.4.3 b Explain the RTS/CTS mechanism used in the Distributed Coordination Function (DCF) of IEEE 802.11 and how it helps in mitigating the hidden terminal problem. A wireless network has a collision probability of 0.3 when RTS/CTS is not used. The data transmission time is 1000 μs, and the combined RTS/CTS overhead is 60 μs. Determine whether enabling RTS/CTS improves the overall transmission performance. CO1 L3 2.2.4 c A cellular base station receives 240 calls per hour with average call duration of 2.5 minutes. Calculate the traffic intensity, and if 12 calls are blocked, find the Grade of Service. CO2 L3 1.4.3 3a Explain the characteristics of wireless links. How does it differ from the wired link. CO1 L2 1.4.3 b Describe how a"
+      ],
+      "answer_start": [
+        0
+      ]
+    },
+    "source_doc": "WMN LP - Copy.pdf",
+    "section": "Course Title: Wireless and Mobile Networ",
+    "question_type": "syllabus_lookup",
+    "gold_chunk_id": "WMN_LP_-_Copy_chunk_0032",
+    "doc_date": "",
+    "verified": false
+  },
+  {
+    "id": "draft_qa_0009",
+    "context": "Course Title: Wireless and Mobile Networks Duration: 1 hour 15 minutes Max. Marks: 40 Note: Answer any two full questions. All questions carry equal marks. Q.No Questions Marks CO BL PI Code 1a Explain the operation of Mobile IP, including agent discovery and registration. CO3 L2 1.4.3 b i. A 5G wireless system operates with a bandwidth of 20 MHz and achieves a spectral efficiency of 4 bits per second per Hertz. Determine the maximum achievable data rate of the system. ii. In a 5G system, a total of 100 Resource Blocks (RBs) are available for allocation. User A is assigned 40 RBs, while User B is assigned 30 RBs. determine the number of remaining Resource Blocks and calculate the overall resource utilization of the system. CO4 L3 1.4.3 c Explain the 5G RAN protocol stack with neat diagram. In the RLC (Radio Link Control) layer of a 5G system, a data packet of 1000 bits is transmitted along with an additional header overhead of 100 bits. Calculate the transmission efficiency of the RLC layer. CO4 L3 1.4.3 2a A satellite transponder provides 36 MHz of usable bandwidth. Voice, video, and data services require 6 MHz, 18 MHz, and 12 MHz respectively. Determine whether the available capacity is sufficient to support all three services. If the demand increases by 25% for video, analyze the resulting capacity problem and suggest a solution. CO3 L2 1.4.3 b A Smart Grid has 1,000 smart meters, each generating a 2- kbps data stream during a reporting interval. Determine the aggregate data requirement and analyze the communication challenge if the available network capacity is only 1 Mbps. Suggest an appropriate strategy for handling the traffic. CO3 L3 1.4.3 c IMT-2020 specifies a user-experienced data rate target of 100 Mbps for wide-area coverage (urban/suburban) and up",
+    "question": "What is the course title mentioned in WMN LP - Copy.pdf (Course Title: Wireless and Mobile)?",
+    "answers": {
+      "text": [
+        "Course Title: Wireless and Mobile Networks Duration: 1 hour 15 minutes Max. Marks: 40 Note: Answer any two full questions. All questions carry equal marks. Q.No Questions Marks CO BL PI Code 1a Explain the operation of Mobile IP, including agent discovery and registration. CO3 L2 1.4.3 b i. A 5G wireless system operates with a bandwidth of 20 MHz and achieves a spectral efficiency of 4 bits per second per Hertz. Determine the maximum achievable data rate of the system. ii. In a 5G system, a total of 100 Resource Blocks (RBs) are available for allocation. User A is assigned 40 RBs, while User B is assigned 30 RBs. determine the number of remaining Resource Blocks and calculate the overall resource utilization of the system. CO4 L3 1.4.3 c Explain the 5G RAN protocol stack with neat diagram. In the RLC (Radio Link Control) layer of a 5G system, a data packet of 1000 bits is transmitted along with an additional header overhead of 100 bits. Calculate the transmission efficiency of the RLC layer. CO4 L3 1.4.3 2a A satellite transponder provides 36 MHz of usable bandwidth. Voice, video, and data services require 6 MHz, 18 MHz, and 12 MHz respectively. Determine whether the available capacity is sufficient to support all three services. If the demand increases by 25% for video, analyze the resulting capacity problem and suggest a solution. CO3 L2 1.4.3 b A Smart Grid has 1,000 smart meters, each generating a 2- kbps data stream during a reporting interval. Determine the aggregate data requirement and analyze the communication challenge if the available network capacity is only 1 Mbps. Suggest an appropriate strategy for handling the traffic. CO3 L3 1.4.3 c IMT-2020 specifies a user-experienced data rate target of 100 Mbps for wide-area coverage (urban/suburban) and up"
+      ],
+      "answer_start": [
+        0
+      ]
+    },
+    "source_doc": "WMN LP - Copy.pdf",
+    "section": "Course Title: Wireless and Mobile",
+    "question_type": "syllabus_lookup",
+    "gold_chunk_id": "WMN_LP_-_Copy_chunk_0035",
+    "doc_date": "",
+    "verified": false
+  },
+  {
+    "id": "draft_qa_0010",
+    "context": "Course Code: 25ECSC312\nCourse Title: Wireless and Mobile Networks\nDuration: 3 hours\nMax. Marks: 100\nNote: Answer any two full questions from Unit-I and Unit-II each, and one full question from Unit-III",
+    "question": "What is the course title mentioned in WMN LP - Copy.pdf (25ECSC312)?",
+    "answers": {
+      "text": [
+        "Course Title: Wireless and Mobile Networks"
+      ],
+      "answer_start": [
+        23
+      ]
+    },
+    "source_doc": "WMN LP - Copy.pdf",
+    "section": "25ECSC312",
+    "question_type": "syllabus_lookup",
+    "gold_chunk_id": "WMN_LP_-_Copy_chunk_0037",
+    "doc_date": "",
+    "verified": false
+  },
+  {
+    "id": "draft_oos_0001",
+    "context": "Department of Computer Science and Engineering Microcontroller and Embedded Systems (26ECSC313) Semester V LAB MANUAL 2026-27 Platform: STM32 NUCLEO-F446RE Development Board IDE: STM32CubeIDE Department of Computer Science and Engineering Department of Computer Science and Engineering Microcontroller and Embedded Systems (26ECSC313) Laboratory Manual Exp. No. Title of the Experiment Page No. Study of Microcontroller Development Environment (IDE, Compiler, Flashing Tools) and Basic Program Execution GPIO Programming and LED Interfacing, Including Blinking Patterns and Digital Output Control Switch Interfacing and Input Handling, Including Debouncing Techniques Bitwise Logic and Arithmetic Instructions Timer Programming and Delay Generation using LED and Buzzer STM32 PWM Signal Generation and Control for LED Dimming using Potentiometer Event-Driven Object Detection Using an Ultrasonic Sensor and External Interupts Serial Communication Using UART, Transmitting and Receiving Data Between Microcontroller and PC Interfacing LDR Sensor and Displaying Light Intensity Using ADC Department of Computer Science and Engineering Department of Computer Science and Engineering Microcontroller and Embedded Systems (26ECSC313) Laboratory Manual EXPERIMENT 1 Study of Microcontroller Development Environment (IDE, Compiler, Flashing Tools) and Basic Program Execution 1. Aim To study the microcontroller development environment, including the IDE, compiler, debugger, and flashing tools, and to create, build, download, and execute a basic program on the STM32 NUCLEO-F446RE development board. 2. Objectives After completing this experiment, students will be able to: ● Understand the purpose of an Integrated Development Environment (IDE). ● Create a new project using STM32CubeIDE. ● Select the STM32 NUCLEO-F446RE development board. ● Understand the process of writing, compiling, and building an Embedded C program. ● Understand the role of the ST-LINK debugger/programmer. ● Build and flash a program into the STM32 microcontroller. ● Run and debug a basic program. 3. Apparatus / Hardware Required 1. STM32 NUCLEO-F446RE Development Board 2. USB Cable 3. PC / Laptop 4. Software Required ● STM32CubeIDE",
+    "question": "What is my current CGPA?",
+    "answers": {
+      "text": [],
+      "answer_start": []
+    },
+    "is_impossible": true,
+    "source_doc": "none",
+    "section": "none",
+    "question_type": "out_of_scope",
+    "gold_chunk_id": "",
+    "doc_date": "",
+    "verified": false
+  },
+  {
+    "id": "draft_oos_0002",
+    "context": "Department of Computer Science and Engineering Microcontroller and Embedded Systems (26ECSC313) Semester V LAB MANUAL 2026-27 Platform: STM32 NUCLEO-F446RE Development Board IDE: STM32CubeIDE Department of Computer Science and Engineering Department of Computer Science and Engineering Microcontroller and Embedded Systems (26ECSC313) Laboratory Manual Exp. No. Title of the Experiment Page No. Study of Microcontroller Development Environment (IDE, Compiler, Flashing Tools) and Basic Program Execution GPIO Programming and LED Interfacing, Including Blinking Patterns and Digital Output Control Switch Interfacing and Input Handling, Including Debouncing Techniques Bitwise Logic and Arithmetic Instructions Timer Programming and Delay Generation using LED and Buzzer STM32 PWM Signal Generation and Control for LED Dimming using Potentiometer Event-Driven Object Detection Using an Ultrasonic Sensor and External Interupts Serial Communication Using UART, Transmitting and Receiving Data Between Microcontroller and PC Interfacing LDR Sensor and Displaying Light Intensity Using ADC Department of Computer Science and Engineering Department of Computer Science and Engineering Microcontroller and Embedded Systems (26ECSC313) Laboratory Manual EXPERIMENT 1 Study of Microcontroller Development Environment (IDE, Compiler, Flashing Tools) and Basic Program Execution 1. Aim To study the microcontroller development environment, including the IDE, compiler, debugger, and flashing tools, and to create, build, download, and execute a basic program on the STM32 NUCLEO-F446RE development board. 2. Objectives After completing this experiment, students will be able to: ● Understand the purpose of an Integrated Development Environment (IDE). ● Create a new project using STM32CubeIDE. ● Select the STM32 NUCLEO-F446RE development board. ● Understand the process of writing, compiling, and building an Embedded C program. ● Understand the role of the ST-LINK debugger/programmer. ● Build and flash a program into the STM32 microcontroller. ● Run and debug a basic program. 3. Apparatus / Hardware Required 1. STM32 NUCLEO-F446RE Development Board 2. USB Cable 3. PC / Laptop 4. Software Required ● STM32CubeIDE",
+    "question": "What is my attendance percentage right now?",
+    "answers": {
+      "text": [],
+      "answer_start": []
+    },
+    "is_impossible": true,
+    "source_doc": "none",
+    "section": "none",
+    "question_type": "out_of_scope",
+    "gold_chunk_id": "",
+    "doc_date": "",
+    "verified": false
+  },
+  {
+    "id": "draft_oos_0003",
+    "context": "Department of Computer Science and Engineering Microcontroller and Embedded Systems (26ECSC313) Semester V LAB MANUAL 2026-27 Platform: STM32 NUCLEO-F446RE Development Board IDE: STM32CubeIDE Department of Computer Science and Engineering Department of Computer Science and Engineering Microcontroller and Embedded Systems (26ECSC313) Laboratory Manual Exp. No. Title of the Experiment Page No. Study of Microcontroller Development Environment (IDE, Compiler, Flashing Tools) and Basic Program Execution GPIO Programming and LED Interfacing, Including Blinking Patterns and Digital Output Control Switch Interfacing and Input Handling, Including Debouncing Techniques Bitwise Logic and Arithmetic Instructions Timer Programming and Delay Generation using LED and Buzzer STM32 PWM Signal Generation and Control for LED Dimming using Potentiometer Event-Driven Object Detection Using an Ultrasonic Sensor and External Interupts Serial Communication Using UART, Transmitting and Receiving Data Between Microcontroller and PC Interfacing LDR Sensor and Displaying Light Intensity Using ADC Department of Computer Science and Engineering Department of Computer Science and Engineering Microcontroller and Embedded Systems (26ECSC313) Laboratory Manual EXPERIMENT 1 Study of Microcontroller Development Environment (IDE, Compiler, Flashing Tools) and Basic Program Execution 1. Aim To study the microcontroller development environment, including the IDE, compiler, debugger, and flashing tools, and to create, build, download, and execute a basic program on the STM32 NUCLEO-F446RE development board. 2. Objectives After completing this experiment, students will be able to: ● Understand the purpose of an Integrated Development Environment (IDE). ● Create a new project using STM32CubeIDE. ● Select the STM32 NUCLEO-F446RE development board. ● Understand the process of writing, compiling, and building an Embedded C program. ● Understand the role of the ST-LINK debugger/programmer. ● Build and flash a program into the STM32 microcontroller. ● Run and debug a basic program. 3. Apparatus / Hardware Required 1. STM32 NUCLEO-F446RE Development Board 2. USB Cable 3. PC / Laptop 4. Software Required ● STM32CubeIDE",
+    "question": "What is today's class timetable for my section?",
+    "answers": {
+      "text": [],
+      "answer_start": []
+    },
+    "is_impossible": true,
+    "source_doc": "none",
+    "section": "none",
+    "question_type": "out_of_scope",
+    "gold_chunk_id": "",
+    "doc_date": "",
+    "verified": false
+  }
+]
