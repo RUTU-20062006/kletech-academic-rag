@@ -242,6 +242,10 @@ class TestN1RagPipeline(unittest.TestCase):
             chat_oos = routes["/api/chat"](ChatRequest(question="What is my current CGPA?"))
             self.assertTrue(chat_oos["grounding"]["abstained"])
 
+            chat_missing = routes["/api/chat"](ChatRequest(question="What is the attendance rule for backlog exams?"))
+            self.assertTrue(chat_missing["grounding"]["abstained"])
+            self.assertEqual(len(chat_missing["citations"]), 0)
+
             metrics = routes["/api/metrics"]()
             self.assertFalse(metrics["available"])
 

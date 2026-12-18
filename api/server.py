@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import json
+import math
 import re
 import time
 from dataclasses import asdict
@@ -14,7 +15,7 @@ from fastapi.responses import FileResponse
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field
 
-from src.grounding import GroundingResult, LexicalGroundingChecker
+from src.grounding import GroundingResult, LexicalGroundingChecker, is_abstention
 from src.ingest import ingest_directory, load_chunks
 from src.retrieve import (
     BM25Retriever,
@@ -26,6 +27,15 @@ from src.retrieve import (
 
 ALLOWED_EXTENSIONS = {".pdf", ".txt", ".md"}
 SENTENCE_SPLIT_RE = re.compile(r"(?<=[.!?])\s+|\n+")
+QUESTION_STOPWORDS = {
+    "what", "when", "where", "which", "who", "whom", "whose", "why", "how",
+    "is", "are", "was", "were", "am", "be", "been", "being",
+    "the", "a", "an", "in", "on", "at", "for", "of", "to", "from", "by", "with", "about",
+    "does", "do", "did", "can", "could", "will", "would", "should", "may", "might",
+    "tell", "me", "give", "explain", "define", "please", "this", "that", "these", "those",
+    "and", "or", "if", "as", "into", "their", "there", "have", "has", "had",
+    "kle", "tech", "technological", "university",
+}
 
 
 class ChatRequest(BaseModel):
@@ -82,37 +92,45 @@ class RuntimeState:
 
 
 def _extractive_fallback_answer(question: str, retrieved: list[RetrievedChunk]) -> tuple[str, float]:
-    """Zero-GPU local answerer that extracts the highest-overlap sentences with citations."""
+    """Zero-GPU local answerer requiring strong keyword overlap before answering."""
+    abstain_msg = (
+        "I cannot answer this from the provided documents. "
+        "No sufficiently relevant passage was found in the current corpus."
+    )
     if not retrieved:
-        return (
-            "I cannot answer this from the provided documents. "
-            "No matching passage was found in the current corpus.",
-            0.0,
-        )
+        return abstain_msg, 0.0
 
-    q_words = set(re.findall(r"[a-z0-9]+", question.lower())) - {
-        "what", "when", "where", "which", "who", "how", "is", "are", "the", "a", "an", "in", "for", "of", "to", "does", "do"
-    }
+    q_words = set(re.findall(r"[a-z0-9]+", question.lower())) - QUESTION_STOPWORDS
+    if not q_words:
+        return abstain_msg, 0.0
+
+    min_chunk_overlap = 1 if len(q_words) <= 1 else max(2, math.ceil(len(q_words) * 0.45))
+    min_sent_overlap = 1 if len(q_words) <= 1 else 2
+
     t0 = time.perf_counter()
     best_sentences: list[tuple[float, str, dict]] = []
 
     for item in retrieved[:3]:
-        for sent in SENTENCE_SPLIT_RE.split(item.chunk["text"]):
+        chunk_text = item.chunk["text"]
+        chunk_words = set(re.findall(r"[a-z0-9]+", chunk_text.lower()))
+        chunk_overlap = len(q_words & chunk_words)
+        if chunk_overlap < min_chunk_overlap:
+            continue
+
+        for sent in SENTENCE_SPLIT_RE.split(chunk_text):
             sent_clean = sent.strip()
             if len(sent_clean) < 12:
                 continue
             s_words = set(re.findall(r"[a-z0-9]+", sent_clean.lower()))
             overlap = len(q_words & s_words)
-            if overlap > 0:
-                best_sentences.append((overlap + max(item.score, 0.0) * 0.1, sent_clean, item.chunk))
+            if overlap >= min_sent_overlap:
+                best_sentences.append(
+                    (overlap + chunk_overlap * 0.5 + max(item.score, 0.0) * 0.1, sent_clean, item.chunk)
+                )
 
     best_sentences.sort(key=lambda row: row[0], reverse=True)
     if not best_sentences:
-        return (
-            "I cannot answer this from the provided documents. "
-            "No matching passage was found in the current corpus.",
-            0.0,
-        )
+        return abstain_msg, 0.0
 
     chosen = best_sentences[:2]
     top_c = chosen[0][2]
@@ -233,7 +251,8 @@ def create_app(
         if state.custom_retrieve_fn is not None:
             retrieved = state.custom_retrieve_fn(query, req.top_k)
         else:
-            raw_hits = state.bm25.search(query, top_k=max(req.top_k, 10))
+            min_score = 0.0 if len(state.chunks) > 3 else None
+            raw_hits = state.bm25.search(query, top_k=max(req.top_k, 10), min_score=min_score)
             retrieved = apply_recency_boost(raw_hits)[: req.top_k]
 
         if state.custom_generate_fn is not None:
@@ -242,6 +261,7 @@ def create_app(
             answer, tps = _extractive_fallback_answer(query, retrieved)
 
         g_res: GroundingResult = state.grounding_checker.check(answer, retrieved)
+        shown_citations = [] if is_abstention(answer) else retrieved
         citations = [
             {
                 "rank": idx,
@@ -256,7 +276,7 @@ def create_app(
                 "method": r.method,
                 "text": r.chunk["text"],
             }
-            for idx, r in enumerate(retrieved, start=1)
+            for idx, r in enumerate(shown_citations, start=1)
         ]
 
         return {
